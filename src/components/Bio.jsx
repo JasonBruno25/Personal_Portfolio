@@ -73,7 +73,7 @@ export default function Bio() {
         <div style={styles.category}>
           <h4 style={styles.categoryTitle}><FaTools style={styles.categoryIcon} /> Frameworks & Tools</h4>
           <div style={styles.skillsList}>
-            {["Flask", "BeautifulSoup", "Flutter", "Jakarta EE", "RESTful APIs", "Git/GitHub", "OpenMP", "MPI", "CUDA", "PrimeFaces", "Gradle", "JUnit", "React", "Firebase", "Qiskit"].map(skill => (
+            {["Flask", "BeautifulSoup", "Flutter", "Jakarta EE", "RESTful APIs", "Git/GitHub", "OpenMP", "MPI", "CUDA", "PrimeFaces", "Gradle", "JUnit", "React", "Firebase", "Qiskit", "AutoCAD", "QuickBase"].map(skill => (
               <span key={skill} style={styles.skillBadge}>{skill}</span>
             ))}
           </div>
