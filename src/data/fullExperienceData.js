@@ -1,13 +1,35 @@
 // We need to make sure that I do this most recent to latest
 export const allExperiences = [
     {
+        company: "Pike Engineering",
+        location: "Sterling, VA",
+        postion: "Permitting Coordinator",
+        period: "August 2026 - Present",
+        bullets: [
+            "Coordinate utility permitting and infrastructure development activities for electric distribution projects, working with engineers, clients, municipalities, and regulatory agencies to obtain approvals for proposed utility construction and modifications",
+            "Prepare, compile, review, and submit permit applications and supporting documentation to various municipal departments, transportation agencies, utility authorities, and other jurisdictions having authority over proposed construction activities",
+            "Research and identify permitting requirements, application procedures, right-of-way restrictions, and regulatory guidelines applicable to utility pole installations, replacements, overhead power lines, and associated infrastructure improvements",
+            "Utilize QGIS for geospatial mapping and analysis, working with roadway layouts, property parcels, existing infrastructure, and geographic data to support utility distribution planning and engineering design",
+            "Export and integrate GIS data into AutoCAD to develop, modify, and maintain utility distribution design plans, illustrating existing and proposed utility pole locations, overhead cable routes, guy wires, anchors, and other infrastructure components in relation to surrounding roadways and property boundaries",
+            "Develop detailed site plans documenting the placement of utility poles and associated infrastructure in relation to roads, property lines, sidewalks, fences, and other existing physical features to support engineering reviews and permitting approvals",
+            "Review engineering drawings and construction plans to verify revision dates, design accuracy, permit requirements, and consistency between submitted documentation and applicable jurisdictional standards",
+            "Collaborate directly with engineers to obtain required technical documentation, resolve design deficiencies, incorporate revisions, and address comments or requested modifications from permitting authorities",
+            "Serve as a liaison between engineering teams, clients, and permitting agencies to communicate application requirements, resolve outstanding issues, and facilitate timely permit processing and approval",
+            "Independently manage and monitor assigned permitting activities, maintaining application records, submission deadlines, approval statuses, and outstanding requirements across multiple projects and jurisdictions",
+            "Coordinate permit application fees and payment processing while maintaining accurate records of associated expenses and ensuring submissions comply with agency procedures",
+            "Utilize Quickbase to enter, update, and monitor permitting information, application statuses, project documentation, and outstanding requirements within the company's work management system",
+            "Coordinate schedules, deliverables, meetings, and follow-up activities with internal team members and external stakeholders to minimize permitting delays and support project timelines",
+            "Monitor permit comments, application progress, and outstanding approvals while proactively communicating with relevant stakeholders to address potential delays and maintain project continuity"
+        ]
+    },
+    {
         // NOTE: Make sure to add about the fast that I did sell items, used the cash register, and sold protection, and credit cards, and other such stuff
         company: "Best Buy Inc",
         location: "Christiansburg, VA",
         position: "Product Flow Specialist",
         period: "September 2024 - December 2025",
         bullets: [
-            "Managed high-volume inventory flow and warehouse operations in a fast-paced retail environment by unloading weekly shipments, processing incoming merchandise, and maintaining accurate stock levels across multiple departments.",
+            "Managed high-volume inventory flow and warehouse operations in a fast-paced retail environment by unloading weekly shipments, processing incoming merchandise, and maintaining accurate stock levels across multiple departments",
             "Coordinated product receiving, storage, and replenishment activities while ensuring inventory integrity through regular audits, stock verification, and proper handling of high-value merchandise",
             "Prepared and fulfilled online in-store, and curbside pickup orders by accurately locating, packaging, and processing products for customers and inter-store transfers within strict fulfillment timelines",
             "Assisted customers directly with carry-outs, loading large products such as televisions and appliances into vehicles while delivering professional customer service and maintaining operational efficiency",

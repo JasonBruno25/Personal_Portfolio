@@ -7,6 +7,18 @@
 // [Position, Time]
 export const resumeExperiences = [
     {
+        company: "Pike Engineering",
+        location: "Sterling, VA",
+        position: "Permitting Coordinator",
+        period: "August 2026 - Present",
+        bullets: [
+            "Coordinate utility permitting activities for electric distribution infrastructure, managing applications, approvals, and regulatory requirements across multiple municipalities and jurisdictions",
+            "Develop and revise utility pole design plans and detailed site plans using QGIS and AutoCAD, integrating geospatial data to document pole placements, overhead cable routes, guy wires, anchors, and surrounding property features",
+            "Collaborate with engineers, clients, and permitting agencies to resolve design deficiencies, address permit comments, and secure approvals for proposed utility construction projects",
+            "Manage permit documentation, application fees, submission schedules, and project status tracking through Quickbase while coordinating stakeholders to maintain regulaltory compliance and minimize approval delays"
+        ]
+    },
+    {
         company: "Virginia Tech",
         location: "Blacksburg, VA",
         position: "Research Assistant | LEWAS Labs",
